@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    
+    {
+      "name": "Debug Docker App",
+      "type": "node",
+      "request": "attach",
+      "port": 9229,
+      "address": "localhost",
+      "restart": true,
+      "skipFiles": ["<node_internals>/**"],
+      "remoteRoot": "/usr/src/app",
+      "localRoot": "${workspaceFolder}"
+    }
+  ]
+}

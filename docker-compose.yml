@@ -4,6 +4,7 @@
     container_name: node_app
     ports:
       - "3000:3000"
+      - "9229:9229"
     volumes:
       - .:/usr/src/app
       - /usr/src/app/node_modules
@@ -11,7 +12,7 @@
       - .env
     depends_on:
       - mongo
-    command: npm run dev
+    command: node --inspect=0.0.0.0:9229 --watch src/index.js
 
   mongo:
     image: mongo:7
